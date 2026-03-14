@@ -19,6 +19,7 @@
     </ItemGroup>
     
     <ItemGroup>
+      <PackageReference Include="AutoMapper" Version="16.1.1" />
       <ProjectReference Include="..\CargoDesk.Application\CargoDesk.Application.csproj" />
       <ProjectReference Include="..\CargoDesk.Domain\CargoDesk.Domain.csproj" />
     </ItemGroup>
